@@ -61,4 +61,4 @@ Clear documentation and meaningful contributions help make technical knowledge m
 
 ---
 
-**Built for learning. Organized for development. Improved through practice.**
+**Built for learning. Organized for development. Improved through practice.
